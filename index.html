@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutuja Mehkarkar | Celestial Portfolio</title>
+    <!-- Tailwind CSS for structural alignments -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Premium Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    function togglePortal() {
+        document.getElementById("contactPortal").classList.toggle("show");
+    }
+</script>
+
+
+
+<body id="master-body">
+
+    <div class="butterfly">
+        <div class="wing left-wing"></div>
+        <div class="wing right-wing"></div>
+        <div class="body"></div>
+    </div>
+
+    <!-- CELESTIAL CANVAS & VIEWPORT LAYERS -->
+    <div class="skybox-layer" id="sky-simulator"></div>
+    <div class="moonlight-aura" id="moonlight-aurora"></div>
+
+    <!-- Immersive Sun -->
+    <div class="sun-container" id="sun-body-wrap">
+        <div class="sun-corona"></div>
+        <div class="sun-element"></div>
+    </div>
+
+    <!-- Immersive Moon -->
+    <div class="moon-container" id="moon-body-wrap">
+        <div class="moon-element">
+            <div class="moon-crater-large"></div>
+            <div class="moon-crater-medium"></div>
+            <div class="moon-crater-small"></div>
+        </div>
+    </div>
+
+    <!-- Morning Clouds Layer -->
+    <div class="clouds-viewport" id="cloud-container-deck"></div>
+
+    <!-- Starfield active only at night -->
+    <div class="starfield-viewport" id="star-layer-deck"></div>
+
+    <!-- NAVIGATION HEADER
+    <nav class="fixed top-0 left-0 w-full z-50 px-[8%] py-3 flex justify-between items-center navbar-glass">
+
+    <div class="logo">
+        R<span>M</span>
+    </div>
+
+    <ul class="hidden md:flex gap-8 text-[12px] tracking-[2px] uppercase font-semibold nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+    </ul>
+
+</nav> -->
+
+    <!-- HERO SECTION (MORNING: BLUE SKY & VOLUMETRIC CLOUDS) -->
+    <section id="home" class="min-h-screen px-[8%] py-32 flex flex-col justify-center max-w-[1400px] mx-auto">
+        <p class="text-blue-600 font-mono text-sm tracking-widest uppercase mb-4 scroll-reveal transition-colors duration-1000"
+            id="hero-tag" style="color: rgb(251, 249, 248);"> IT Graduate | Future Software Engineer</p>
+
+        <!-- Individual Letter Hover Interaction -->
+        <h1 class="hero-name" style="color: rgb(208, 178, 104); ">
+            <span>R</span>
+            <span>U</span>
+            <span>T</span>
+            <span>U</span>
+            <span>J</span>
+            <span>A</span>
+            <span>&nbsp;</span>
+            <span>M</span>
+            <span>E</span>
+            <span>H</span>
+            <span>K</span>
+            <span>A</span>
+            <span>R</span>
+            <span>K</span>
+            <span>A</span>
+            <span>R</span>
+        </h1>
+        <h2 class="text-2xl md:text-3xl text-slate-800 font-light max-w-3xl mb-8 leading-relaxed scroll-reveal delay-1 transition-colors duration-1000"
+            id="hero-h2">
+            Every application starts with a simple idea. I enjoy turning those ideas into interactive experiences,
+            functional systems, and solutions that make life a little easier. </h2>
+
+        <p class="text-slate-600 max-w-xl text-base leading-relaxed mb-10 scroll-reveal delay-2 transition-colors duration-1000"
+            id="hero-p">
+            A strong foundation in programming, web development, databases, and software engineering principles. I am
+            actively seeking opportunities to apply my skills, tackle new challenges, and continue growing as a
+            developer in a collaborative environment. </p>
+
+    </section>
+
+    <!-- ACADEMIC ORBIT -->
+    <section id="academics" class="px-[8%] py-24 max-w-[1300px] mx-auto">
+        <div class="mb-16 scroll-reveal">
+            <h2 class="text-3xl font-bold text-slate-800 transition-colors duration-1000" id="edu-title">
+                Academic Orbit
+            </h2>
+        </div>
+
+        <div class="space-y-8 max-w-4xl mx-auto">
+
+            <div class="celestial-card p-8 scroll-reveal delay-1">
+                <div class="flex justify-between items-start flex-wrap gap-3 mb-4">
+                    <h4 class="text-xl font-bold text-slate-800 transition-colors duration-1000">
+                        Masters in Computer Application (MCA)
+                    </h4>
+
+                    <span class="text-xs font-mono tracking-wider" style="color:#000 !important;">
+                        2026 - 2028
+                    </span>
+                </div>
+
+                <div class="text-sm italic text-slate-500" style="color: black;">
+                    D.Y Patil University | Navi Mumbai
+                </div>
+            </div>
+
+            <div class="celestial-card p-8 scroll-reveal delay-2">
+                <div class="flex justify-between items-start flex-wrap gap-3 mb-4">
+                    <h4 class="text-xl font-bold text-slate-800 transition-colors duration-1000">
+                        Bachelor's in Information Technology
+                    </h4>
+
+                    <span class="text-xs font-mono tracking-wider" style="color:#000 !important;">
+                        2023 - 2026
+                    </span>
+                </div>
+
+                <div class="text-sm italic text-slate-500 mb-4" style="color: black">
+                    Pillai University | Navi Mumbai
+                </div>
+
+                <p class="text-sm text-slate-600 font-medium" style="color: black">
+                    Graduated with a CGPA of 8.74
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TECHNICAL STACK SECTION (AFTERNOON TRANSITION) -->
+    <section id="skills" class="px-[8%] py-24 max-w-[1300px] mx-auto min-h-screen flex flex-col justify-center">
+        <div class="mb-16 scroll-reveal">
+            <h2 class="text-3xl font-bold text-slate-800 transition-colors duration-1000" id="skills-title">Technical
+                Core Matrix</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="celestial-card p-8 scroll-reveal delay-1">
+                <h3 class="text-lg font-bold text-slate-800 mb-6 border-b border-blue-500/10 pb-3 transition-colors duration-1000"
+                    id="card-h-1">Languages</h3>
+                <ul class="space-y-4 text-slate-600 text-sm transition-colors duration-1000" id="card-list-1">
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Core
+                        Java</li>
+                    <li class="flex items-center gap-3"><span
+                            class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Advance Java</li>
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Python
+                        Basics</li>
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>SQL
+                    </li>
+                </ul>
+            </div>
+
+            <div class="celestial-card p-8 scroll-reveal delay-2">
+                <h3 class="text-lg font-bold text-slate-800 mb-6 border-b border-blue-500/10 pb-3 transition-colors duration-1000"
+                    id="card-h-2">Web Stack</h3>
+                <ul class="space-y-4 text-slate-600 text-sm transition-colors duration-1000" id="card-list-2">
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>HTML5
+                        & CSS3</li>
+                    <li class="flex items-center gap-3"><span
+                            class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>JavaScript (ES6+)</li>
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>React
+                        Library</li>
+                </ul>
+            </div>
+
+            <div class="celestial-card p-8 scroll-reveal delay-3">
+                <h3 class="text-lg font-bold text-slate-800 mb-6 border-b border-blue-500/10 pb-3 transition-colors duration-1000"
+                    id="card-h-3">Frameworks</h3>
+                <ul class="space-y-4 text-slate-600 text-sm transition-colors duration-1000" id="card-list-3">
+                    <li class="flex items-center gap-3"><span
+                            class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Hibernate ORM</li>
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>JDBC
+                    </li>
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>OOP
+                        Principles</li>
+                </ul>
+            </div>
+
+            <div class="celestial-card p-8 scroll-reveal delay-1">
+                <h3 class="text-lg font-bold text-slate-800 mb-6 border-b border-blue-500/10 pb-3 transition-colors duration-1000"
+                    id="card-h-4">Toolsets</h3>
+                <ul class="space-y-4 text-slate-600 text-sm transition-colors duration-1000" id="card-list-4">
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Git
+                        Versioning</li>
+                    <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>VS
+                        Code Workspace</li>
+                    <li class="flex items-center gap-3"><span
+                            class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Eclipse</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS GRID (EVENING SUNSET SHIFT) -->
+    <section id="projects" class="px-[8%] py-24 max-w-[1300px] mx-auto min-h-screen flex flex-col justify-center">
+        <div class="mb-16 scroll-reveal">
+            <h2 class="text-3xl font-bold text-slate-800 transition-colors duration-1000" id="proj-title"> Things I've
+                Built </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="celestial-card project-card p-8 scroll-reveal delay-1">
+                <div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4 transition-colors duration-1000" id="p-title-1">
+                        Restaurant Management System</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-6 transition-colors duration-1000"
+                        id="p-desc-1">
+                        Designed and developed a full-featured restaurant management system that handles table
+                        reservations, customer management, order processing, billing, and payment transactions.
+                        Integrated OTP-based booking confirmation and optimized database interactions using Hibernate
+                        ORM for reliable and efficient performance.</p>
+                </div>
+                <div class="flex gap-2.5 font-mono text-xs transition-colors duration-1000" id="p-tech-1"
+                    style="color:#000 !important;">
+                    • <span>Java Core</span> • <span>Hibernate</span> • <span>MySQL</span> • <span>Web Technology</span>
+                </div>
+            </div>
+
+            <div class="celestial-card project-card p-8 scroll-reveal delay-1">
+                <div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4 transition-colors duration-1000" id="p-title-2">
+                        Movie Booking Application</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-6 transition-colors duration-1000"
+                        id="p-desc-2">
+                        Developed a cross-platform movie ticket booking application using Flutter and Firebase, enabling
+                        users to browse movies, reserve seats, and manage bookings seamlessly. Integrated Firebase
+                        services for real-time data storage and authentication, ensuring smooth user experiences and
+                        reliable transaction handling. </p>
+                </div>
+                <div class="flex gap-2.5 font-mono text-xs transition-colors duration-1000" id="p-tech-2"
+                    style="color:#000 !important;">
+                    • <span>Flutter</span> • <span>Firebase</span> </div>
+
+            </div>
+
+            <div class="celestial-card project-card p-8 scroll-reveal delay-1">
+                <div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-4 transition-colors duration-1000" id="p-title-3">
+                        Flavours of the Resto</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-6 transition-colors duration-1000"
+                        id="p-desc-3">
+                        Built a responsive recipe discovery platform where users can explore, share, and manage recipes
+                        with ease. Designed an interactive frontend using HTML, CSS, and JavaScript, while leveraging
+                        PHP and MySQL to handle backend operations and data management. </p>
+                </div>
+                <div class="flex gap-2.5 font-mono text-xs transition-colors duration-1000" id="p-tech-2"
+                    style="color:#000 !important;">
+                    • <span>HTML5</span> • <span>CSS3</span> • <span>Js</span> • <span>PHP Backend</span> •
+                    <span>MySQL</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE TIMELINE (TWILIGHT SHIFT) -->
+    <section id="experience" class="px-[8%] py-24 max-w-[1300px] mx-auto">
+        <div class="max-w-5xl mx-auto">
+            <!-- Internships Timeline -->
+            <div class="mb-12 scroll-reveal">
+                <h2 class="text-3xl font-bold text-slate-800 transition-colors duration-1000" id="exp-title">Internship
+                    Experience</h2>
+            </div>
+            <div class="space-y-6">
+                <div class="celestial-card p-8 scroll-reveal delay-1">
+                    <div class="flex justify-between items-start mb-4 flex-wrap gap-2">
+                        <h4 class="text-lg font-bold text-slate-800 transition-colors duration-1000" id="exp-card-h1">
+                            Java Development Intern</h4>
+                        <span class="text-xs text-blue-600 font-mono tracking-wider transition-colors duration-1000"
+                            id="exp-card-date1">08/2025 – 09/2025</span>
+                    </div>
+                    <div class="text-xs italic mb-4 transition-colors duration-1000"
+     id="exp-card-company1"
+     style="color:#000 !important;">
+    Brainwave Matrix Solution (Virtual)
+</div>
+                    <p class="text-sm text-slate-600 leading-relaxed transition-colors duration-1000"
+                        id="exp-card-desc1">
+                        Developed Java desktop applications using Swing and object-oriented programming principles.
+                        Focused on writing clean, maintainable code, debugging efficiently, and ensuring reliable
+                        application performance through proper code structure and testing.
+                    </p>
+                </div>
+
+                <div class="celestial-card p-8 scroll-reveal delay-2">
+                    <div class="flex justify-between items-start mb-4 flex-wrap gap-2">
+                        <h4 class="text-lg font-bold text-slate-800 transition-colors duration-1000" id="exp-card-h2">
+                            Json Programmer Intern</h4>
+                        <span class="text-xs text-blue-600 font-mono tracking-wider transition-colors duration-1000"
+                            id="exp-card-date2">04/2024 – 07/2024</span>
+                    </div>
+                    <div class="text-xs italic mb-4 transition-colors duration-1000"
+     id="exp-card-company2"
+     style="color:#000 !important;">
+    Programming HUB (Navi Mumbai)
+</div>
+                    <p class="text-sm text-slate-600 leading-relaxed transition-colors duration-1000"
+                        id="exp-card-desc2">
+                        Converted and organized raw data into standardized JSON formats while ensuring accuracy and
+                        consistency. Worked closely with the development team to maintain reliable data structures and
+                        improve overall data quality. </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS (STARRY NIGHT SHIFT - ANKITA PHOTO LAYOUT) -->
+    <section id="certificates" class="certificate-section">
+
+        <div class="certificate-left">
+            <h2>Certificates</h2>
+
+            <p>
+                A collection of certifications representing my continuous learning
+                journey in software development, web technologies and professional
+                skills. Hover or click a certificate to preview it.
+            </p>
+        </div>
+
+
+        <div class="certificate-slider">
+
+            <div class="cert-thumb active" data-img="excel.png" data-title="Advance Excel"
+                data-provider="QSpiders Certification">
+
+                <img src="excel.png">
+            </div>
+
+            <div class="cert-thumb" data-img="psbl.png" data-title="Public Speaking and Body Language "
+                data-provider="Internship Certificate">
+
+                <img src="psbl.png">
+            </div>
+
+            <div class="cert-thumb" data-img="aso.png" data-title="ASO Marketing "
+                data-provider="Professional Certification">
+
+                <img src="aso.png">
+            </div>
+        </div>
+
+
+
+        <div class="certificate-preview">
+
+            <div class="preview-image">
+                <img src="excel.png" id="previewImg">
+            </div>
+
+            <h3 id="previewTitle">
+                Advance Excel
+            </h3>
+
+        </div>
+
+    </section>
+    <section id="conclusion">
+
+        <div class="shooting-star star1"></div>
+        <div class="shooting-star star2"></div>
+        <div class="shooting-star star3"></div>
+
+        <div class="conclusion-content">
+
+            <h1>Ready For The Next Adventure?</h1>
+
+            <p>
+                Thanks for visiting my universe.
+                Enter the portal and let's create something extraordinary.
+            </p>
+
+            <div class="black-hole-container" onclick="togglePortal()">
+
+                <div class="black-hole"></div>
+
+                <div class="accretion-ring"></div>
+
+                <div class="glow-ring"></div>
+
+            </div>
+
+            <span class="portal-text">
+                Enter The Portal
+            </span>
+
+            <div class="contact-portal" id="contactPortal">
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rutujamehkarkar04@gmail.com" target="_blank">
+                    📧 Email Me
+                </a>
+                <a href="https://www.linkedin.com/in/linkedin.com/in/rutuja-mehkarkar-217935298" target="_blank">
+                    💼 LinkedIn
+                </a>
+                <!-- <a href="#">
+                    ⚡ GitHub
+                </a> -->
+                <a href="resume.pdf" target="_blank">
+                    📄 Resume
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- HTML ABOVE -->
+
+    <script>
+        window.addEventListener("DOMContentLoaded", () => {
+            document.querySelectorAll(".cert-thumb").forEach(thumb => {
+                thumb.addEventListener("click", () => {
+
+                    document.querySelectorAll(".cert-thumb")
+                        .forEach(t => t.classList.remove("active"));
+
+                    thumb.classList.add("active");
+
+                    document.getElementById("previewImg").src = thumb.dataset.img;
+                    document.getElementById("previewTitle").textContent = thumb.dataset.title;
+                    document.getElementById("previewProvider").textContent = thumb.dataset.provider;
+                });
+            });
+        });
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
